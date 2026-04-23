@@ -9,3 +9,5 @@ fruits.shift();
 // 3. Log the updated array and its length
 console.log(fruits);
 console.log(fruits.length);
+
+
